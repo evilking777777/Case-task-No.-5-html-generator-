@@ -1,0 +1,62 @@
+/* Базовый (фирменный) шрифт — если установлен локально */
+:root{
+  --brand-font: TTNorms;
+}
+
+/* 5 дополнительных вариантов шрифта (Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=PT+Sans:wght@400;700&display=swap');
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0;
+  padding:24px;
+  font-family: var(--brand-font), Arial, sans-serif;
+  background:#f6f7fb;
+  color:#111;
+}
+
+.card{
+  max-width:900px;
+  margin:0 auto;
+  background:#fff;
+  border-radius:16px;
+  padding:24px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+h1{ font-size:20px; margin:0 0 12px; }
+h2{ font-size:28px; margin:0 0 16px; }
+h3{ margin:20px 0 8px; }
+
+p, li{ line-height:1.6; }
+
+.hint{ color:#555; margin:0 0 12px; }
+.note{ color:#666; margin:12px 0 0; font-size:14px; }
+
+.fonts{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:10px 0 0;
+}
+
+button{
+  border:1px solid #ddd;
+  background:#fff;
+  padding:10px 12px;
+  border-radius:10px;
+  cursor:pointer;
+}
+
+button:hover{ background:#f2f2f2; }
+
+code{
+  background:#f1f1f1;
+  padding:2px 6px;
+  border-radius:6px;
+}

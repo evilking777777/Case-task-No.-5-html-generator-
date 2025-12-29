@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Университет «Синергия» — практическая подготовка</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h2>Университет «Синергия»</h2>
+
+    <section>
+      <h3>Описание организации</h3>
+      <p>
+        Университет «Синергия» — образовательная организация, реализующая программы высшего образования,
+        среднего профессионального образования, дополнительного профессионального образования, а также
+        корпоративное обучение. Обучение может проходить в очном и дистанционном форматах.
+      </p>
+    </section>
+
+    <section>
+      <h3>Основные направления деятельности</h3>
+      <ul>
+        <li>Высшее образование (бакалавриат, магистратура)</li>
+        <li>Среднее профессиональное образование (колледж)</li>
+        <li>Дополнительное профессиональное образование и курсы</li>
+        <li>Корпоративное обучение и бизнес-образование</li>
+        <li>Онлайн-обучение и дистанционные программы</li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Шрифты (фирменный + 5 вариантов)</h3>
+      <p class="hint">
+        Базовый шрифт задан как «TTNorms» (если установлен в системе). Ниже — 5 альтернативных шрифтов,
+        подключенных через Google Fonts. Нажмите кнопку, чтобы переключить шрифт страницы.
+      </p>
+
+      <div class="fonts">
+        <button data-font="TTNorms">TTNorms (если установлен)</button>
+        <button data-font="Inter">Inter</button>
+        <button data-font="Montserrat">Montserrat</button>
+        <button data-font="Roboto">Roboto</button>
+        <button data-font="Open Sans">Open Sans</button>
+        <button data-font="PT Sans">PT Sans</button>
+      </div>
+
+      <p class="note">
+        Если фирменный шрифт недоступен, браузер автоматически использует запасные варианты (fallback),
+        заданные в CSS.
+      </p>
+    </section>
+
+    <footer>
+      <small>Страница сгенерирована скриптом <code>generate_page.py</code></small>
+    </footer>
+  </main>
+
+  <script>
+    const root = document.documentElement;
+    document.querySelectorAll("button[data-font]").forEach(btn => {
+      btn.addEventListener("click", () => {
+        root.style.setProperty("--brand-font", btn.dataset.font);
+      });
+    });
+  </script>
+</body>
+</html>
